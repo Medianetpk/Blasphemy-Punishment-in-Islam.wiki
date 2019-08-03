@@ -1,0 +1,1 @@
+In the book “Muhammad (S.A.W) Ke Naam Par”, the author Obaid Shah has briefly analyzed Salman Taseer and Aasia bibi case. The concept of [blasphemy punishment in Islam](https://medianet.org.pk/punishment-of-blasphemy-in-islam) is also explained in the book along with a complete judicial record of both cases. 
